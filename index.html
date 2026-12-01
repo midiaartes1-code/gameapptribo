@@ -28,15 +28,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .av-marcus{background:#e8f5d0;color:#3d6b00}
 .av-juan{background:#e8f5d0;color:#3d6b00}
 .av-joaovitor{background:#fef3c7;color:#92400e}
-.av-diego{background:#dbeafe;color:#1e40af}
 .av-wallison{background:#dbeafe;color:#1e40af}
-.av-filipe{background:#dbeafe;color:#1e40af}
 .av-angelo{background:#dbeafe;color:#1e40af}
 .av-everson{background:#fce7f3;color:#9d174d}
-.av-a{background:#ede8f5;color:#3d0070}
-.av-r{background:#ede8f5;color:#3d0070}
-.av-c{background:#ede8f5;color:#3d0070}
-.av-s{background:#ede8f5;color:#3d0070}
+.av-artemio{background:#fef9c3;color:#78350f}
+.av-melks{background:#ede8f5;color:#3d0070}
+.av-makaule{background:#d1fae5;color:#065f46}
+.av-adriely{background:#ede8f5;color:#3d0070}
+.av-sofia{background:#ede8f5;color:#3d0070}
+.av-raiane{background:#ede8f5;color:#3d0070}
+.av-camila{background:#ede8f5;color:#3d0070}
 .person-name{font-size:14px;font-weight:500;color:#1a1a1a}
 .person-role{font-size:12px;color:#999}
 .pts-display{font-size:28px;font-weight:500;color:#82b800;margin-bottom:2px}
@@ -45,7 +46,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .rb-1{background:#f0ffd6;color:#3d6b00}
 .rb-2{background:#f5f5f5;color:#444}
 .rb-3{background:#fff3e0;color:#8b4513}
-.rb-4,.rb-5,.rb-6,.rb-7{background:#f9f9f9;color:#999}
+.rb-4,.rb-5,.rb-6,.rb-7,.rb-8,.rb-9{background:#f9f9f9;color:#999}
 .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .service-btn{padding:9px 10px;border:1px solid #e5e5e5;border-radius:8px;background:#fff;cursor:pointer;text-align:left;transition:all .15s}
 .service-btn:hover{border-color:#ccc;background:#fafafa}
@@ -59,7 +60,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .r1{background:#f0ffd6;color:#3d6b00}
 .r2{background:#f5f5f5;color:#555}
 .r3{background:#fff3e0;color:#8b4513}
-.r4,.r5,.r6,.r7,.r8{background:#f9f9f9;color:#aaa}
+.r4,.r5,.r6,.r7,.r8,.r9{background:#f9f9f9;color:#aaa}
 .rank-name{flex:1;font-size:13px;color:#1a1a1a}
 .rank-pts{font-size:13px;font-weight:500;color:#1a1a1a}
 .rank-premio{font-size:12px;color:#82b800;font-weight:600;margin-left:6px}
@@ -161,6 +162,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <div class="pts-display" id="pts-joaovitor">0</div><div class="pts-label">pontos no mês</div>
         <div id="rankbadge-joaovitor"></div>
       </div>
+      <div class="person-card">
+        <div class="person-header"><div class="avatar av-angelo">A</div><div><div class="person-name">Angelo</div><div class="person-role">Barbeiro</div></div></div>
+        <div class="pts-display" id="pts-angelo">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-angelo"></div>
+      </div>
     </div>
   </div>
 
@@ -168,24 +174,24 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <div class="card-title">Barbeiros — Jardim São Luís</div>
     <div class="person-grid">
       <div class="person-card">
-        <div class="person-header"><div class="avatar av-diego">D</div><div><div class="person-name">Diego</div><div class="person-role">Barbeiro</div></div></div>
-        <div class="pts-display" id="pts-diego">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-diego"></div>
+        <div class="person-header"><div class="avatar av-artemio">At</div><div><div class="person-name">Artemio</div><div class="person-role">Barbeiro</div></div></div>
+        <div class="pts-display" id="pts-artemio">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-artemio"></div>
+      </div>
+      <div class="person-card">
+        <div class="person-header"><div class="avatar av-melks">Mk</div><div><div class="person-name">Melks</div><div class="person-role">Barbeiro</div></div></div>
+        <div class="pts-display" id="pts-melks">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-melks"></div>
+      </div>
+      <div class="person-card">
+        <div class="person-header"><div class="avatar av-makaule">Mk</div><div><div class="person-name">Makaule</div><div class="person-role">Barbeiro</div></div></div>
+        <div class="pts-display" id="pts-makaule">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-makaule"></div>
       </div>
       <div class="person-card">
         <div class="person-header"><div class="avatar av-wallison">W</div><div><div class="person-name">Wallison</div><div class="person-role">Barbeiro</div></div></div>
         <div class="pts-display" id="pts-wallison">0</div><div class="pts-label">pontos no mês</div>
         <div id="rankbadge-wallison"></div>
-      </div>
-      <div class="person-card">
-        <div class="person-header"><div class="avatar av-filipe">F</div><div><div class="person-name">Filipe</div><div class="person-role">Barbeiro</div></div></div>
-        <div class="pts-display" id="pts-filipe">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-filipe"></div>
-      </div>
-      <div class="person-card">
-        <div class="person-header"><div class="avatar av-angelo">A</div><div><div class="person-name">Angelo</div><div class="person-role">Barbeiro</div></div></div>
-        <div class="pts-display" id="pts-angelo">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-angelo"></div>
       </div>
       <div class="person-card">
         <div class="person-header"><div class="avatar av-everson">E</div><div><div class="person-name">Everson</div><div class="person-role">Barbeiro</div></div></div>
@@ -199,24 +205,24 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <div class="card-title">Recepcionistas</div>
     <div class="person-grid">
       <div class="person-card">
-        <div class="person-header"><div class="avatar av-a">A</div><div><div class="person-name">Adrielle</div><div class="person-role">Recepcionista</div></div></div>
-        <div class="pts-display" id="pts-adrielle">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-adrielle"></div>
+        <div class="person-header"><div class="avatar av-adriely">Ad</div><div><div class="person-name">Adriely</div><div class="person-role">Recepcionista</div></div></div>
+        <div class="pts-display" id="pts-adriely">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-adriely"></div>
       </div>
       <div class="person-card">
-        <div class="person-header"><div class="avatar av-r">R</div><div><div class="person-name">Raiany</div><div class="person-role">Recepcionista</div></div></div>
-        <div class="pts-display" id="pts-raiany">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-raiany"></div>
-      </div>
-      <div class="person-card">
-        <div class="person-header"><div class="avatar av-c">C</div><div><div class="person-name">Camilia</div><div class="person-role">Recepcionista</div></div></div>
-        <div class="pts-display" id="pts-camilia">0</div><div class="pts-label">pontos no mês</div>
-        <div id="rankbadge-camilia"></div>
-      </div>
-      <div class="person-card">
-        <div class="person-header"><div class="avatar av-s">S</div><div><div class="person-name">Sofia</div><div class="person-role">Recepcionista</div></div></div>
+        <div class="person-header"><div class="avatar av-sofia">So</div><div><div class="person-name">Sofia</div><div class="person-role">Recepcionista</div></div></div>
         <div class="pts-display" id="pts-sofia">0</div><div class="pts-label">pontos no mês</div>
         <div id="rankbadge-sofia"></div>
+      </div>
+      <div class="person-card">
+        <div class="person-header"><div class="avatar av-raiane">Ra</div><div><div class="person-name">Raiane</div><div class="person-role">Recepcionista</div></div></div>
+        <div class="pts-display" id="pts-raiane">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-raiane"></div>
+      </div>
+      <div class="person-card">
+        <div class="person-header"><div class="avatar av-camila">Ca</div><div><div class="person-name">Camila</div><div class="person-role">Recepcionista</div></div></div>
+        <div class="pts-display" id="pts-camila">0</div><div class="pts-label">pontos no mês</div>
+        <div id="rankbadge-camila"></div>
       </div>
     </div>
   </div>
@@ -225,9 +231,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <div class="card-title">Meta coletiva da barbearia</div>
     <div class="coletiva-total" id="pts-coletiva">0</div>
     <div class="pts-label">pontos somados de toda a equipe</div>
-    <div class="progress-wrap"><div class="progress-label"><span>Bronze — R$100 dividido igualmente</span><span>3.825</span></div><div class="progress-bar"><div class="progress-fill pf-bronze" id="prog-col-b" style="width:0%"></div></div></div>
-    <div class="progress-wrap"><div class="progress-label"><span>Prata — R$300 dividido igualmente</span><span>7.850</span></div><div class="progress-bar"><div class="progress-fill pf-prata" id="prog-col-p" style="width:0%"></div></div></div>
-    <div class="progress-wrap"><div class="progress-label"><span>Ouro — R$600 dividido igualmente</span><span>15.700</span></div><div class="progress-bar"><div class="progress-fill pf-ouro" id="prog-col-o" style="width:0%"></div></div></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Bronze — R$100 dividido igualmente</span><span>16.000</span></div><div class="progress-bar"><div class="progress-fill pf-bronze" id="prog-col-b" style="width:0%"></div></div></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Prata — R$200 dividido igualmente</span><span>17.000</span></div><div class="progress-bar"><div class="progress-fill pf-prata" id="prog-col-p" style="width:0%"></div></div></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Ouro — R$300 dividido igualmente</span><span>18.000</span></div><div class="progress-bar"><div class="progress-fill pf-ouro" id="prog-col-o" style="width:0%"></div></div></div>
     <div id="badge-coletiva" class="badge badge-none">Sem meta</div>
   </div>
 </div>
@@ -242,19 +248,20 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <option value="marcus">Marcus</option>
         <option value="juan">Juan</option>
         <option value="joaovitor">João Victor</option>
+        <option value="angelo">Angelo</option>
       </optgroup>
       <optgroup label="Barbeiros — Jardim São Luís">
-        <option value="diego">Diego</option>
+        <option value="artemio">Artemio</option>
+        <option value="melks">Melks</option>
+        <option value="makaule">Makaule</option>
         <option value="wallison">Wallison</option>
-        <option value="filipe">Filipe</option>
-        <option value="angelo">Angelo</option>
         <option value="everson">Everson</option>
       </optgroup>
       <optgroup label="Recepcionistas">
-        <option value="adrielle">Adrielle</option>
-        <option value="raiany">Raiany</option>
-        <option value="camilia">Camilia</option>
+        <option value="adriely">Adriely</option>
         <option value="sofia">Sofia</option>
+        <option value="raiane">Raiane</option>
+        <option value="camila">Camila</option>
       </optgroup>
     </select>
   </div>
@@ -289,9 +296,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 <!-- METAS -->
 <div id="tab-metas" class="panel">
   <div class="card">
-    <div class="card-title">Sistema de outubro 2026</div>
+    <div class="card-title">Sistema de dezembro 2026</div>
     <div class="info-box" style="background:#f0ffd6;border-color:#c6efb3;color:#2d5a00">
-      🏆 Outubro é mês de ranking puro. Quem produzir mais pontos leva mais. Sem mínimo, sem nível — a disputa é do 1º ao último dia.
+      🏆 Dezembro é mês de ranking puro. Quem produzir mais pontos leva mais. Sem mínimo, sem nível — a disputa é do 1º ao último dia.
     </div>
   </div>
 
@@ -300,13 +307,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <table class="premio-table">
       <thead><tr><th>Posição</th><th>Prêmio</th></tr></thead>
       <tbody>
-        <tr><td><span class="pos-medal r1">1º</span></td><td class="pts-col">R$ 500</td></tr>
-        <tr><td><span class="pos-medal r2">2º</span></td><td class="pts-col">R$ 400</td></tr>
-        <tr><td><span class="pos-medal r3">3º</span></td><td class="pts-col">R$ 300</td></tr>
-        <tr><td><span class="pos-medal r4">4º</span></td><td class="pts-col">R$ 200</td></tr>
-        <tr><td><span class="pos-medal r4">5º</span></td><td class="pts-col">R$ 100</td></tr>
-        <tr><td><span class="pos-medal r4">6º</span></td><td class="pts-col">R$ 100</td></tr>
-        <tr><td><span class="pos-medal r4">7º</span></td><td class="pts-col">R$ 100</td></tr>
+        <tr><td><span class="pos-medal r1">1º</span></td><td class="pts-col">R$ 300</td></tr>
+        <tr><td><span class="pos-medal r2">2º</span></td><td class="pts-col">R$ 200</td></tr>
+        <tr><td><span class="pos-medal r3">3º</span></td><td class="pts-col">R$ 100</td></tr>
+        <tr><td><span class="pos-medal r4">4º</span></td><td class="pts-col">R$ 100</td></tr>
+        <tr><td><span class="pos-medal r4">5º</span></td><td class="pts-col">R$ 50</td></tr>
+        <tr><td><span class="pos-medal r4">6º</span></td><td class="pts-col">—</td></tr>
+        <tr><td><span class="pos-medal r4">7º</span></td><td class="pts-col">—</td></tr>
+        <tr><td><span class="pos-medal r4">8º</span></td><td class="pts-col">—</td></tr>
+        <tr><td><span class="pos-medal r4">9º</span></td><td class="pts-col">—</td></tr>
       </tbody>
     </table>
   </div>
@@ -319,7 +328,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
         <tr><td><span class="pos-medal r1">1ª</span></td><td class="pts-col">R$ 300</td></tr>
         <tr><td><span class="pos-medal r2">2ª</span></td><td class="pts-col">R$ 200</td></tr>
         <tr><td><span class="pos-medal r3">3ª</span></td><td class="pts-col">R$ 100</td></tr>
-        <tr><td><span class="pos-medal r4">4ª</span></td><td class="pts-col">R$ 100</td></tr>
+        <tr><td><span class="pos-medal r4">4ª</span></td><td class="pts-col">—</td></tr>
       </tbody>
     </table>
   </div>
@@ -329,12 +338,12 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <table class="premio-table">
       <thead><tr><th>Nível</th><th>Pontos</th><th>Prêmio total</th><th>Por pessoa</th></tr></thead>
       <tbody>
-        <tr><td><span class="badge badge-bronze">Bronze</span></td><td>3.825</td><td class="pts-col">R$ 100</td><td class="pts-col">~R$ 9</td></tr>
-        <tr><td><span class="badge badge-prata">Prata</span></td><td>7.850</td><td class="pts-col">R$ 300</td><td class="pts-col">~R$ 27</td></tr>
-        <tr><td><span class="badge badge-ouro">Ouro</span></td><td>15.700</td><td class="pts-col">R$ 600</td><td class="pts-col">~R$ 55</td></tr>
+        <tr><td><span class="badge badge-bronze">Bronze</span></td><td>16.000</td><td class="pts-col">R$ 100</td><td class="pts-col">~R$ 8</td></tr>
+        <tr><td><span class="badge badge-prata">Prata</span></td><td>17.000</td><td class="pts-col">R$ 200</td><td class="pts-col">~R$ 15</td></tr>
+        <tr><td><span class="badge badge-ouro">Ouro</span></td><td>18.000</td><td class="pts-col">R$ 300</td><td class="pts-col">~R$ 23</td></tr>
       </tbody>
     </table>
-    <div style="font-size:12px;color:#aaa;margin-top:8px">Dividido igualmente entre todos (11 pessoas).</div>
+    <div style="font-size:12px;color:#aaa;margin-top:8px">Dividido igualmente entre todos (13 pessoas).</div>
   </div>
 
   <div class="card">
@@ -401,7 +410,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
-import { getFirestore, doc, setDoc, getDoc, onSnapshot, collection, getDocs, increment, arrayUnion, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+import { getFirestore, doc, setDoc, getDoc, onSnapshot, collection, getDocs, increment, arrayUnion, arrayRemove } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyBPx3cpPy9xuqExFtq0Q1SCqEufhcLej0w",
@@ -428,14 +437,14 @@ const SERVICOS_BARB = [
 
 const MESES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const DIAS=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
-const BARBEIROS=['marcus','juan','joaovitor','diego','wallison','filipe','angelo','everson'];
-const RECEPS=['adrielle','raiany','camilia','sofia'];
+const BARBEIROS=['marcus','juan','joaovitor','angelo','artemio','melks','makaule','wallison','everson'];
+const RECEPS=['adriely','sofia','raiane','camila'];
 const TODAS_PESSOAS=[...BARBEIROS,...RECEPS];
 
-const PREMIOS_BARB=[500,400,300,200,100,100,100];
-const PREMIOS_RECEP=[300,200,100,100];
+const PREMIOS_BARB=[300,200,100,100,50,0,0,0,0];
+const PREMIOS_RECEP=[300,200,100,0];
 
-const NOMES={marcus:'Marcus',juan:'Juan',joaovitor:'João Victor',diego:'Diego',wallison:'Wallison',filipe:'Filipe',angelo:'Angelo',everson:'Everson',adrielle:'Adrielle',raiany:'Raiany',camilia:'Camilia',sofia:'Sofia'};
+const NOMES={marcus:'Marcus',juan:'Juan',joaovitor:'João Victor',angelo:'Angelo',artemio:'Artemio',melks:'Melks',makaule:'Makaule',wallison:'Wallison',everson:'Everson',adriely:'Adriely',sofia:'Sofia',raiane:'Raiane',camila:'Camila'};
 
 let estado={};
 TODAS_PESSOAS.forEach(p=>{estado[p]={pts:0,hist:[]};});
@@ -472,22 +481,10 @@ async function salvarIncremento(pessoaKey,pts,entry){
   }catch(e){showToast('Erro ao salvar. Verifique a conexão.');}
 }
 
-// Remove o lançamento pelo id dentro de uma transação.
-// Só desconta os pontos se o lançamento realmente existir no banco,
-// e recalcula o total a partir do histórico (evita desconto em dobro ou item "fantasma").
 async function salvarDecremento(pessoaKey,entry){
   try{
-    await runTransaction(db,async(tx)=>{
-      const snap=await tx.get(docRef);
-      if(!snap.exists()) return;
-      const atual=snap.data()[pessoaKey];
-      if(!atual||!Array.isArray(atual.hist)) return;
-      const novoHist=atual.hist.filter(h=>h.id!==entry.id);
-      if(novoHist.length===atual.hist.length) return; // já tinha sido removido
-      const novoPts=novoHist.reduce((s,h)=>s+(Number(h.pts)||0),0);
-      tx.set(docRef,{[pessoaKey]:{pts:novoPts,hist:novoHist}},{merge:true});
-    });
-  }catch(e){showToast('Erro ao remover. Verifique a conexão.');}
+    await setDoc(docRef,{[pessoaKey]:{pts:increment(-entry.pts),hist:arrayRemove(entry)}},{merge:true});
+  }catch(e){showToast('Erro ao salvar. Verifique a conexão.');}
 }
 
 window.showTab=function(t,btn){
@@ -560,23 +557,18 @@ function renderHistorico(){
 
 function setP(id,val,max){const el=document.getElementById(id);if(el)el.style.width=Math.min(100,Math.round((val/max)*100))+'%';}
 
-function calcBadge(pts,niveis){
-  if(pts>=niveis[2])return{txt:'Ouro',cls:'badge-ouro'};
-  if(pts>=niveis[1])return{txt:'Prata',cls:'badge-prata'};
-  if(pts>=niveis[0])return{txt:'Bronze',cls:'badge-bronze'};
-  return{txt:'Sem meta',cls:'badge-none'};
-}
-
 function getRankLabel(pos,premio){
-  const emojis=['🥇','🥈','🥉','4º','5º','6º','7º','8º'];
-  const cls=['rb-1','rb-2','rb-3','rb-4','rb-5','rb-6','rb-7','rb-7'];
-  return `<span class="rank-badge ${cls[pos]}">${emojis[pos]} ${pos+1}º lugar · R$ ${premio}</span>`;
+  const emojis=['🥇','🥈','🥉','4º','5º','6º','7º','8º','9º'];
+  const cls=['rb-1','rb-2','rb-3','rb-4','rb-5','rb-6','rb-7','rb-8','rb-9'];
+  const p=premio>0?` · R$ ${premio}`:'';
+  return `<span class="rank-badge ${cls[pos]}">${emojis[pos]} ${pos+1}º lugar${p}</span>`;
 }
 
 function getRankLabelRecep(pos,premio){
   const emojis=['🥇','🥈','🥉','4ª'];
   const cls=['rb-1','rb-2','rb-3','rb-4'];
-  return `<span class="rank-badge ${cls[pos]}">${emojis[pos]} ${pos+1}ª lugar · R$ ${premio}</span>`;
+  const p=premio>0?` · R$ ${premio}`:'';
+  return `<span class="rank-badge ${cls[pos]}">${emojis[pos]} ${pos+1}ª lugar${p}</span>`;
 }
 
 function updateUI(){
@@ -588,73 +580,74 @@ function updateUI(){
     if(el) el.textContent=estado[p].pts;
   });
 
-  // Ranking badges no painel
-  // Quem está com 0 ponto não aparece em posição nem com prêmio
   const sortedBarb=[...BARBEIROS].sort((a,b)=>estado[b].pts-estado[a].pts);
   sortedBarb.forEach((p,i)=>{
     const el=document.getElementById('rankbadge-'+p);
-    if(el) el.innerHTML=estado[p].pts>0?getRankLabel(i,PREMIOS_BARB[i]||0):'<span class="rank-badge rb-7">Sem pontos ainda</span>';
+    if(el) el.innerHTML=getRankLabel(i,PREMIOS_BARB[i]||0);
   });
 
   const sortedRecep=[...RECEPS].sort((a,b)=>estado[b].pts-estado[a].pts);
   sortedRecep.forEach((p,i)=>{
     const el=document.getElementById('rankbadge-'+p);
-    if(el) el.innerHTML=estado[p].pts>0?getRankLabelRecep(i,PREMIOS_RECEP[i]||0):'<span class="rank-badge rb-4">Sem pontos ainda</span>';
+    if(el) el.innerHTML=getRankLabelRecep(i,PREMIOS_RECEP[i]||0);
   });
 
-  // Coletiva
-  setP('prog-col-b',col,3825);
-  setP('prog-col-p',col,7850);
-  setP('prog-col-o',col,15700);
-  const bc=calcBadge(col,[3825,7850,15700]);
+  setP('prog-col-b',col,16000);
+  setP('prog-col-p',col,17000);
+  setP('prog-col-o',col,18000);
+  let bcTxt='Sem meta',bcCls='badge-none';
+  if(col>=18000){bcTxt='Ouro';bcCls='badge-ouro';}
+  else if(col>=17000){bcTxt='Prata';bcCls='badge-prata';}
+  else if(col>=16000){bcTxt='Bronze';bcCls='badge-bronze';}
   const ec=document.getElementById('badge-coletiva');
-  if(ec){ec.textContent=bc.txt;ec.className='badge '+bc.cls;}
+  if(ec){ec.textContent=bcTxt;ec.className='badge '+bcCls;}
 }
 
 function renderRanking(){
-  const ranks=['r1','r2','r3','r4','r5','r6','r7','r8'];
+  const ranks=['r1','r2','r3','r4','r5','r6','r7','r8','r9'];
   const sortedBarb=[...BARBEIROS].sort((a,b)=>estado[b].pts-estado[a].pts);
   document.getElementById('ranking-barb').innerHTML=sortedBarb.map((p,i)=>{
-    const temPts=estado[p].pts>0;
     const premio=PREMIOS_BARB[i]||0;
+    const avKey='av-'+p;
+    const initials=p==='joaovitor'?'JV':p==='artemio'?'At':p==='melks'?'Mk':p==='makaule'?'Mk':NOMES[p][0];
     return `<div class="ranking-item">
-      <div class="rank-num ${temPts?ranks[i]:'r8'}">${temPts?i+1:'–'}</div>
-      <div class="avatar av-${p}" style="width:30px;height:30px;font-size:11px">${NOMES[p][0]}</div>
+      <div class="rank-num ${ranks[i]}">${i+1}</div>
+      <div class="avatar ${avKey}" style="width:30px;height:30px;font-size:11px">${initials}</div>
       <div class="rank-name">${NOMES[p]}</div>
       <div class="rank-pts">${estado[p].pts} pts</div>
-      <div class="rank-premio">${temPts?'R$ '+premio:'—'}</div>
+      <div class="rank-premio">${premio>0?'R$ '+premio:'—'}</div>
     </div>`;
   }).join('');
 
   const sortedRecep=[...RECEPS].sort((a,b)=>estado[b].pts-estado[a].pts);
   document.getElementById('ranking-recep').innerHTML=sortedRecep.map((p,i)=>{
-    const temPts=estado[p].pts>0;
     const premio=PREMIOS_RECEP[i]||0;
-    const av=p==='adrielle'?'av-a':p==='raiany'?'av-r':p==='camilia'?'av-c':'av-s';
+    const avKey='av-'+p;
+    const initials=p==='adriely'?'Ad':p==='sofia'?'So':p==='raiane'?'Ra':'Ca';
     return `<div class="ranking-item">
-      <div class="rank-num ${temPts?ranks[i]:'r8'}">${temPts?i+1:'–'}</div>
-      <div class="avatar ${av}" style="width:30px;height:30px;font-size:11px">${NOMES[p][0]}</div>
+      <div class="rank-num ${ranks[i]}">${i+1}</div>
+      <div class="avatar ${avKey}" style="width:30px;height:30px;font-size:11px">${initials}</div>
       <div class="rank-name">${NOMES[p]}</div>
       <div class="rank-pts">${estado[p].pts} pts</div>
-      <div class="rank-premio">${temPts?'R$ '+premio:'—'}</div>
+      <div class="rank-premio">${premio>0?'R$ '+premio:'—'}</div>
     </div>`;
   }).join('');
 }
 
-// ADMIN
 const PESSOAS_INFO=[
   {key:'marcus',nome:'Marcus',role:'Barbeiro'},
   {key:'juan',nome:'Juan',role:'Barbeiro'},
   {key:'joaovitor',nome:'João Victor',role:'Barbeiro'},
-  {key:'diego',nome:'Diego',role:'Barbeiro'},
-  {key:'wallison',nome:'Wallison',role:'Barbeiro'},
-  {key:'filipe',nome:'Filipe',role:'Barbeiro'},
   {key:'angelo',nome:'Angelo',role:'Barbeiro'},
+  {key:'artemio',nome:'Artemio',role:'Barbeiro'},
+  {key:'melks',nome:'Melks',role:'Barbeiro'},
+  {key:'makaule',nome:'Makaule',role:'Barbeiro'},
+  {key:'wallison',nome:'Wallison',role:'Barbeiro'},
   {key:'everson',nome:'Everson',role:'Barbeiro'},
-  {key:'adrielle',nome:'Adrielle',role:'Recepcionista'},
-  {key:'raiany',nome:'Raiany',role:'Recepcionista'},
-  {key:'camilia',nome:'Camilia',role:'Recepcionista'},
+  {key:'adriely',nome:'Adriely',role:'Recepcionista'},
   {key:'sofia',nome:'Sofia',role:'Recepcionista'},
+  {key:'raiane',nome:'Raiane',role:'Recepcionista'},
+  {key:'camila',nome:'Camila',role:'Recepcionista'},
 ];
 
 window.verificarSenha=function(){
@@ -699,13 +692,14 @@ function renderAdminBody(){
       if(!grupos[day]) grupos[day]=[];
       grupos[day].push(x);
     });
-    const avKey=p.key==='adrielle'?'av-a':p.key==='raiany'?'av-r':p.key==='camilia'?'av-c':p.key==='sofia'?'av-s':'av-'+p.key;
+    const avKey='av-'+p.key;
+    const initials=p.key==='joaovitor'?'JV':p.key==='artemio'?'At':p.key==='melks'?'Mk':p.key==='makaule'?'Mk':p.key==='adriely'?'Ad':p.key==='sofia'?'So':p.key==='raiane'?'Ra':p.key==='camila'?'Ca':p.nome[0];
     const histHTML=Object.keys(grupos).length===0
       ?'<div class="admin-empty">Nenhum lançamento ainda.</div>'
       :Object.entries(grupos).map(([day,items])=>`
         <div class="day-group-title">${day}</div>
         ${items.map(x=>`<div class="admin-hist-row"><span class="admin-hist-label">${x.label}</span><div style="display:flex;align-items:center;gap:4px"><span class="admin-hist-meta">${x.hora||''}</span><span class="admin-hist-pts">+${x.pts}</span><button class="admin-remove-btn" onclick="removerLancamento('${p.key}',${x.id})">remover</button></div></div>`).join('')}`).join('');
-    return `<div class="admin-person-block"><div class="admin-person-title"><div class="avatar ${avKey}" style="width:30px;height:30px;font-size:11px">${p.nome[0]}</div><span class="admin-person-name">${p.nome}</span><span class="admin-person-pts">${pts} pts</span><span style="font-size:12px;color:#aaa;margin-left:4px">${p.role}</span></div>${histHTML}</div>${idx<PESSOAS_INFO.length-1?'<div class="admin-divider"></div>':''}`;
+    return `<div class="admin-person-block"><div class="admin-person-title"><div class="avatar ${avKey}" style="width:30px;height:30px;font-size:11px">${initials}</div><span class="admin-person-name">${p.nome}</span><span class="admin-person-pts">${pts} pts</span><span style="font-size:12px;color:#aaa;margin-left:4px">${p.role}</span></div>${histHTML}</div>${idx<PESSOAS_INFO.length-1?'<div class="admin-divider"></div>':''}`;
   }).join('');
 }
 
@@ -811,11 +805,9 @@ window.confirmarReset=async function(){
     const zerado={};
     TODAS_PESSOAS.forEach(p=>{zerado[p]={pts:0,hist:[]};});
     await setDoc(docRef,zerado,{merge:false});
-    TODAS_PESSOAS.forEach(p=>{estado[p]={pts:0,hist:[]};});
-    updateUI();
-    input.value='';
-    showToast('Histórico salvo. Novo mês iniciado.');
-  }catch(e){showToast('Erro ao salvar histórico.');}
+    showToast('Mês encerrado e pontos zerados!');
+    document.getElementById('confirm-reset-input').value='';
+  }catch(e){showToast('Erro ao encerrar o mês.');}
 };
 
 function showToast(msg){
@@ -824,8 +816,7 @@ function showToast(msg){
   setTimeout(()=>t.classList.remove('show'),2500);
 }
 
-renderServicos();updateUI();
-setTimeout(salvarBackupDiario, 3000);
+renderServicos();
 </script>
 </body>
 </html>
